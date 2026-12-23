@@ -9,3 +9,6 @@ def get_user(users, user_id):
         if u["id"] == user_id:
             return u
     return users[0]
+    
+def multiply(a, b):
+    return a * b
